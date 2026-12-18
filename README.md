@@ -581,7 +581,7 @@ Contributions, bug reports and technical suggestions are welcome.
 
 ## Author
 
-**Lucas Knight**
+**Lucas Ong**
 
 Backend & Full-Stack Developer
 
